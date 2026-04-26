@@ -1,0 +1,142 @@
+{
+  "total_spawned": 167,
+  "total_arrived": 154,
+  "total_completed_any": 167,
+  "avg_travel_time": 34.365269461077844,
+  "min_travel_time": 3.0,
+  "max_travel_time": 66.0,
+  "road_stats": {
+    "r01": {
+      "passed": 98,
+      "avg_occupancy": 1.225,
+      "capacity": 15
+    },
+    "r02": {
+      "passed": 68,
+      "avg_occupancy": 0.86,
+      "capacity": 15
+    },
+    "r03": {
+      "passed": 49,
+      "avg_occupancy": 1.3575,
+      "capacity": 15
+    },
+    "r04": {
+      "passed": 0,
+      "avg_occupancy": 0.0,
+      "capacity": 15
+    },
+    "r05": {
+      "passed": 48,
+      "avg_occupancy": 1.345,
+      "capacity": 15
+    },
+    "r06": {
+      "passed": 0,
+      "avg_occupancy": 0.0,
+      "capacity": 15
+    },
+    "r07": {
+      "passed": 28,
+      "avg_occupancy": 0.775,
+      "capacity": 15
+    },
+    "r08": {
+      "passed": 0,
+      "avg_occupancy": 0.0,
+      "capacity": 15
+    },
+    "r09": {
+      "passed": 25,
+      "avg_occupancy": 0.715,
+      "capacity": 15
+    },
+    "r10": {
+      "passed": 0,
+      "avg_occupancy": 0.0,
+      "capacity": 15
+    },
+    "r11": {
+      "passed": 47,
+      "avg_occupancy": 1.3025,
+      "capacity": 15
+    },
+    "r12": {
+      "passed": 0,
+      "avg_occupancy": 0.0,
+      "capacity": 15
+    },
+    "r13": {
+      "passed": 0,
+      "avg_occupancy": 0.0,
+      "capacity": 15
+    },
+    "r14": {
+      "passed": 0,
+      "avg_occupancy": 0.0,
+      "capacity": 15
+    },
+    "r15": {
+      "passed": 45,
+      "avg_occupancy": 1.31,
+      "capacity": 15
+    },
+    "r16": {
+      "passed": 0,
+      "avg_occupancy": 0.0,
+      "capacity": 15
+    },
+    "r17": {
+      "passed": 70,
+      "avg_occupancy": 0.875,
+      "capacity": 15
+    },
+    "r18": {
+      "passed": 84,
+      "avg_occupancy": 1.0525,
+      "capacity": 15
+    }
+  },
+  "junction_stats": {
+    "J1": {
+      "dispatched": 98,
+      "avg_wait_ticks": 5.6020408163265305,
+      "ways": 3
+    },
+    "J2": {
+      "dispatched": 49,
+      "avg_wait_ticks": 5.204081632653061,
+      "ways": 3
+    },
+    "J3": {
+      "dispatched": 48,
+      "avg_wait_ticks": 2.625,
+      "ways": 2
+    },
+    "J4": {
+      "dispatched": 115,
+      "avg_wait_ticks": 6.6521739130434785,
+      "ways": 3
+    },
+    "J5": {
+      "dispatched": 28,
+      "avg_wait_ticks": 5.142857142857143,
+      "ways": 3
+    },
+    "J6": {
+      "dispatched": 70,
+      "avg_wait_ticks": 2.1142857142857143,
+      "ways": 3
+    }
+  },
+  "sink_stats": {
+    "SINK_East": {
+      "received": 70,
+      "avg_travel_time": 49.0
+    },
+    "SINK_South": {
+      "received": 84,
+      "avg_travel_time": 23.63095238095238
+    }
+  }
+}
